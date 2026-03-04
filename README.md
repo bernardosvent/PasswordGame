@@ -51,3 +51,5 @@ O tamanho total da string final deve ser obrigatoriamente um número Primo.
 Linguagem: Kotlin
 
 Paradigma: Funcional / Orientado a Objetos
+
+Desenvolvido com ⚽ e ☕.
